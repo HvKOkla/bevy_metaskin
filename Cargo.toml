@@ -3,7 +3,7 @@ name = "bevy_metaskin"
 version = "0.1.0"
 edition = "2024"
 description = "MetaHuman-inspired skin rendering experiments for Bevy"
-license = "MIT"
+license = "Apache-2.0"
 repository = "https://github.com/HvKOkla/Metaskin"
 
 [dependencies]
