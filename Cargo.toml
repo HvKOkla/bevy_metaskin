@@ -27,3 +27,8 @@ bevy = { version = "0.20", default-features = false, features = [
     "bevy_shader",
     "bevy_window",
 ] }
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
