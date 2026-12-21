@@ -1,0 +1,29 @@
+[package]
+name = "bevy_metaskin"
+version = "0.1.0"
+edition = "2024"
+description = "MetaHuman-inspired skin rendering experiments for Bevy"
+license = "MIT"
+repository = "https://github.com/HvKOkla/Metaskin"
+
+[dependencies]
+bevy = { version = "0.20", default-features = false, features = [
+    "bevy_asset",
+    "bevy_core_pipeline",
+    "bevy_pbr",
+    "bevy_render",
+    "bevy_shader",
+    "bevy_window",
+] }
+
+[dev-dependencies]
+bevy = { version = "0.20", default-features = false, features = [
+    "bevy_winit",
+    "x11",
+    "bevy_pbr",
+    "bevy_render",
+    "bevy_asset",
+    "bevy_core_pipeline",
+    "bevy_shader",
+    "bevy_window",
+] }
