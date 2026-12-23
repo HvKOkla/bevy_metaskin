@@ -13,7 +13,7 @@
 // limitations under the License.
 
 use bevy::prelude::*;
-use bevy_metaskin::{MetaskinPlugin, MetaskinSettings, SkinQuality};
+use bevy_metaskin::{MetaskinPlugin, MetaskinSettings};
 
 fn main() {
     App::new()
@@ -25,5 +25,11 @@ fn main() {
 
 fn setup(mut commands: Commands, settings: Res<MetaskinSettings>) {
     println!("Metaskin quality: {:?}", settings.quality);
+    println!("Demo skeleton: no SkinMaterial yet.");
+
     commands.spawn(Camera3d::default());
+    commands.spawn((
+        DirectionalLight::default(),
+        Transform::from_xyz(4.0, 8.0, 4.0).looking_at(Vec3::ZERO, Vec3::Y),
+    ));
 }

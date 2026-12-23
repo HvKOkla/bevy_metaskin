@@ -1,0 +1,1 @@
+See [AGENTS.md](AGENTS.md) for full repository instructions, architecture, conventions, and R&D constraints.
